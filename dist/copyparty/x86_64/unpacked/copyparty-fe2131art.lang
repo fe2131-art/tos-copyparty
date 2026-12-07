@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Copyparty TOS 7 Docker application.
+# File name MUST be: copyparty.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty 是适用于您的 TerraMaster NAS 的文件共享服务器：可通过任意浏览器浏览、下载和上传文件，并提供图片和视频缩略图（内置 Pillow 与 FFmpeg 的 ac 版本）。基于 Docker Hub 上的官方 Copyparty Docker 镜像打包（MIT License）。默认情况下，局域网内的任何人无需登录即可读写共享文件夹——如需设置账号，请将 copyparty.conf 文件放入 cfg 文件夹（详见项目文档）。文件保存在应用的数据文件夹中。"
+
+[zh-hk]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty 是適用於您的 TerraMaster NAS 的檔案分享伺服器：可透過任意瀏覽器瀏覽、下載和上傳檔案，並提供圖片和影片縮圖（內建 Pillow 與 FFmpeg 的 ac 版本）。基於 Docker Hub 上的官方 Copyparty Docker 映像打包（MIT License）。預設情況下，區域網路內的任何人無需登入即可讀寫共用資料夾——如需設定帳號，請將 copyparty.conf 檔案放入 cfg 資料夾（詳見項目文件）。檔案儲存在應用的資料資料夾中。"
+
+[en-us]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[ko-kr]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty는 TerraMaster NAS용 파일 공유 서버입니다. 모든 브라우저에서 파일을 탐색, 다운로드, 업로드할 수 있으며 이미지와 동영상 썸네일을 제공합니다(Pillow와 FFmpeg이 포함된 ac 에디션). Docker Hub의 공식 Copyparty Docker 이미지(MIT License)를 기반으로 패키징되었습니다. 기본적으로 네트워크의 모든 사용자가 로그인 없이 공유 폴더를 읽고 쓸 수 있습니다. 계정을 추가하려면 copyparty.conf 파일을 cfg 폴더에 두세요(프로젝트 문서 참조). 파일은 앱의 데이터 폴더에 저장됩니다."
+
+[ja-jp]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty は TerraMaster NAS 向けのファイル共有サーバーです。あらゆるブラウザからファイルの閲覧・ダウンロード・アップロードができ、画像と動画のサムネイルも表示します（Pillow と FFmpeg 入りの ac エディション）。Docker Hub の公式 Copyparty Docker イメージ（MIT License）を基にパッケージ化しました。既定ではネットワーク内の誰でもログインなしに共有フォルダを読み書きできます。アカウントを追加するには copyparty.conf ファイルを cfg フォルダに置いてください（プロジェクトのドキュメント参照）。ファイルはアプリのデータフォルダに保存されます。"
+
+[de-de]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty ist ein Dateifreigabe-Server für Ihr TerraMaster NAS: Dateien lassen sich von jedem Browser aus durchsuchen, herunterladen und hochladen, mit Vorschaubildern für Bilder und Videos (ac-Edition mit Pillow und FFmpeg). Paketiert aus dem offiziellen Copyparty-Docker-Image auf Docker Hub (MIT License). Standardmäßig kann jeder in Ihrem Netzwerk den freigegebenen Ordner ohne Anmeldung lesen und schreiben — Konten richten Sie ein, indem Sie eine copyparty.conf-Datei in den cfg-Ordner legen (siehe Projektdokumentation). Die Dateien liegen im Datenordner der App."
+
+[fr-fr]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty est un serveur de partage de fichiers pour votre NAS TerraMaster : parcourez, téléchargez et envoyez des fichiers depuis n'importe quel navigateur, avec des miniatures pour les images et les vidéos (édition ac avec Pillow et FFmpeg). Package créé à partir de l'image Docker officielle Copyparty sur Docker Hub (MIT License). Par défaut, toute personne sur votre réseau peut lire et écrire dans le dossier partagé sans identifiant : pour ajouter des comptes, placez un fichier copyparty.conf dans le dossier cfg (voir la documentation du projet). Les fichiers sont stockés dans le dossier de données de l'application."
+
+[it-it]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty è un server di condivisione file per il tuo NAS TerraMaster: sfoglia, scarica e carica file da qualsiasi browser, con miniature per immagini e video (edizione ac con Pillow e FFmpeg). Pacchetto basato sull'immagine Docker ufficiale di Copyparty su Docker Hub (MIT License). Per impostazione predefinita chiunque sulla tua rete può leggere e scrivere nella cartella condivisa senza login: per aggiungere account, metti un file copyparty.conf nella cartella cfg (vedi la documentazione del progetto). I file sono salvati nella cartella dati dell'app."
+
+[es-es]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty es un servidor para compartir archivos para tu NAS TerraMaster: explora, descarga y sube archivos desde cualquier navegador, con miniaturas de imágenes y vídeos (edición ac con Pillow y FFmpeg). Empaquetado desde la imagen Docker oficial de Copyparty en Docker Hub (MIT License). Por defecto, cualquier persona de tu red puede leer y escribir en la carpeta compartida sin iniciar sesión: para añadir cuentas, coloca un archivo copyparty.conf en la carpeta cfg (consulta la documentación del proyecto). Los archivos se guardan en la carpeta de datos de la aplicación."
+
+[hu-hu]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "A Copyparty fájlmegosztó szerver TerraMaster NAS eszközökhöz: bármely böngészőből tallózhat, letölthet és feltölthet fájlokat, képek és videók bélyegképeivel (Pillow-t és FFmpeg-et tartalmazó ac kiadás). A Docker Hub hivatalos Copyparty Docker-képe (MIT License) alapján csomagolva. Alapértelmezés szerint a hálózatán bárki bejelentkezés nélkül olvashatja és írhatja a megosztott mappát — fiókok hozzáadásához helyezzen egy copyparty.conf fájlt a cfg mappába (lásd a projekt dokumentációját). A fájlok az alkalmazás adatmappájában tárolódnak."
+
+[pl-pl]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty to serwer udostępniania plików dla Twojego NAS TerraMaster: przeglądaj, pobieraj i przesyłaj pliki z dowolnej przeglądarki, z miniaturami obrazów i filmów (edycja ac z Pillow i FFmpeg). Spakowano na podstawie oficjalnego obrazu Docker Copyparty z Docker Hub (MIT License). Domyślnie każdy w Twojej sieci może odczytywać i zapisywać udostępniony folder bez logowania — aby dodać konta, umieść plik copyparty.conf w folderze cfg (patrz dokumentacja projektu). Pliki są przechowywane w folderze danych aplikacji."
+
+[tr-tr]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty, TerraMaster NAS'ınız için bir dosya paylaşım sunucusudur: herhangi bir tarayıcıdan dosyalara göz atın, indirin ve yükleyin; resim ve video küçük resimleri desteklenir (Pillow ve FFmpeg içeren ac sürümü). Docker Hub'daki resmi Copyparty Docker görüntüsünden (MIT License) paketlenmiştir. Varsayılan olarak ağınızdaki herkes oturum açmadan paylaşılan klasörü okuyup yazabilir: hesap eklemek için cfg klasörüne bir copyparty.conf dosyası koyun (proje belgelerine bakın). Dosyalar uygulamanın veri klasöründe saklanır."
+
+[ru-ru]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty — это сервер обмена файлами для вашего NAS TerraMaster: просматривайте, скачивайте и загружайте файлы из любого браузера, с миниатюрами изображений и видео (редакция ac с Pillow и FFmpeg). Пакет собран из официального Docker-образа Copyparty на Docker Hub (MIT License). По умолчанию любой пользователь вашей сети может читать и записывать общую папку без входа — чтобы добавить учётные записи, поместите файл copyparty.conf в папку cfg (см. документацию проекта). Файлы хранятся в папке данных приложения."
+
+[pt-pt]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "O Copyparty é um servidor de partilha de ficheiros para o seu NAS TerraMaster: navegue, transfira e carregue ficheiros a partir de qualquer navegador, com miniaturas de imagens e vídeos (edição ac com Pillow e FFmpeg). Empacotado a partir da imagem Docker oficial do Copyparty no Docker Hub (MIT License). Por predefinição, qualquer pessoa na sua rede pode ler e escrever na pasta partilhada sem iniciar sessão: para adicionar contas, coloque um ficheiro copyparty.conf na pasta cfg (consulte a documentação do projeto). Os ficheiros ficam guardados na pasta de dados da aplicação."
+
+[cs-cz]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[da-dk]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[nl-nl]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[nb-no]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[sv-se]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[el-gr]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[ro-ro]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[th-th]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[vi-vn]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[id-id]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[ar-sa]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."
+
+[he-il]
+name = "Copyparty"
+auth = "fe2131-art"
+descript = "Copyparty is a file-sharing server for your TerraMaster NAS: browse, download and upload files from any browser, with image and video thumbnails (ac edition with Pillow and FFmpeg). Packaged from the official Copyparty Docker image on Docker Hub (MIT License). By default anyone on your network can read and write the shared folder with no login — add accounts by placing a copyparty.conf file in the cfg folder (see the project documentation). Files are stored in the app's data folder."

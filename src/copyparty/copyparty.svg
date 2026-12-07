@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#b45309"/>
+  <!-- Original two-documents motif (drawn for this package; not the upstream logo) -->
+  <path d="M168 128 h128 l56 56 v168 a16 16 0 0 1 -16 16 h-168 a16 16 0 0 1 -16 -16 v-208 a16 16 0 0 1 16 -16 Z" fill="#fef3c7"/>
+  <path d="M296 128 l56 56 h-40 a16 16 0 0 1 -16 -16 Z" fill="#fcd34d"/>
+  <rect x="192" y="208" width="136" height="14" rx="7" fill="#b45309"/>
+  <rect x="192" y="244" width="136" height="14" rx="7" fill="#b45309" opacity="0.65"/>
+  <rect x="192" y="280" width="88" height="14" rx="7" fill="#b45309" opacity="0.65"/>
+  <path d="M208 296 h128 l56 56 v32 a16 16 0 0 1 -16 16 h-168 a16 16 0 0 1 -16 -16 v-72 a16 16 0 0 1 16 -16 Z" fill="#ffffff" opacity="0.92"/>
+  <path d="M336 296 l56 56 h-40 a16 16 0 0 1 -16 -16 Z" fill="#fde68a"/>
+</svg>

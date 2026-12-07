@@ -1,0 +1,76 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: copyparty/ac:1.20.29
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # The command overrides the Docker failsafe, it does not replace
+    # the entrypoint. The image entrypoint is
+    # /bin/ash /z/cpp.sh -c /z/initcfg, so compose's command is
+    # appended after it: copyparty -c /z/initcfg -v .::rw.
+    # The -v .::rw argument is REQUIRED for the app to serve
+    # anything: the upstream image refuses to share /w when it runs
+    # in Docker with no user config file (failsafe, see the
+    # research file). With it, the default config shares the /w
+    # folder read-write for anyone, exactly the default behaviour
+    # the upstream Docker README documents ("share the current
+    # folder (/w inside the container) as read-write for anyone").
+    # There is no login by default; accounts are added by dropping
+    # a copyparty.conf into the cfg volume (see below and the
+    # .lang). Do NOT remove this argument without also supplying
+    # a config file, or the server answers 500 on every request.
+    command: ["-v", ".::rw"]
+    volumes:
+      # /w is the shared folder: everything the user puts here is
+      # served (read-write) at the webroot. The image's default
+      # config chdirs into /w, so this is also where uploads land
+      # and where the .hist thumbnail/index folder is created.
+      - /Volume1/DockerAppData/__APP_ID__/data:/w
+      # /cfg is the optional config folder. The image's default
+      # config (/z/initcfg) loads every *.conf file from here, so
+      # a user who wants accounts or access rules drops a
+      # copyparty.conf in this folder (see the .lang). It also
+      # persists the sessions database (copyparty/sessions.db)
+      # and the default TLS certificate the image creates. An
+      # empty cfg folder is fine: the server only warns that no
+      # .conf files were found and keeps the default behaviour.
+      - /Volume1/DockerAppData/__APP_ID__/cfg:/cfg
+    # Web UI only (the image listens on 3923 by default and binds
+    # [::] by default). No other port is published (the
+    # single-port policy, same as the other apps). The image's
+    # optional FTP/SFTP/TFTP servers are not enabled by the
+    # default config and stay off.
+    ports:
+      - "18108:3923"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # user: 1000:1000, as the upstream Docker README documents
+    # (docker run -u 1000). The image sets no USER of its own and
+    # its entrypoint does no chown or privilege drop, so the
+    # server runs as whichever UID the compose file picks; 1000
+    # keeps files created in /w owned by the NAS admin user
+    # instead of root. Same choice as Uptime Kuma (#4).
+    user: "1000:1000"
+    healthcheck:
+      # The probe is the one from the upstream basic-docker-compose
+      # example (wget --spider on /?reset=/._ so the probe stays
+      # out of the access log), repeated here with the pipeline's
+      # usual timings. The image is Alpine-based, so busybox wget
+      # is available (verified live, see the research file).
+      # / answers 200 as soon as the server is up, before any
+      # login, so a fresh install reports healthy right away.
+      test: ["CMD-SHELL", "wget --spider -q 127.0.0.1:3923/?reset=/._ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    # Upstream's basic-docker-compose example sets a 15s grace
+    # period so the thumbnailer can finish its current file
+    # before the container is killed.
+    stop_grace_period: 15s
+
+x-app-meta:
+  web:
+    port: 18108
+    protocol: http
